@@ -1,0 +1,55 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 1058319,
+    "appName": "WF MK white 3D",
+    "appType": "watchface",
+    "version": {
+      "code": 3,
+      "name": "1.0.2"
+    },
+    "icon": "icon.png",
+    "vender": "ja",
+    "description": "WF MK white 3D"
+  },
+  "runtime": {
+    "apiVersion": {
+      "minVersion": "1.0.0",
+      "compatible": "1.0.0",
+      "target": "1.0.1"
+    }
+  },
+  "permissions": [],
+  "targets": {
+    "390x450-active2": {
+      "module": {
+        "watchface": {
+          "path": "watchface/index",
+          "main": 1,
+          "lockscreen": 1
+        }
+      },
+      "platforms": [
+        {
+          "name": "active2-square",
+          "deviceSource": 10223872
+        },
+        {
+          "name": "active2-square",
+          "deviceSource": 10223873
+        },
+        {
+          "name": "active2-square",
+          "deviceSource": 10223875
+        }
+      ],
+      "designWidth": 390
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "WF MK white 3D"
+    }
+  },
+  "defaultLanguage": "en-US"
+}
